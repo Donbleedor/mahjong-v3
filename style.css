@@ -51,7 +51,7 @@ body {
     height: min(100dvh, calc(100vw * 20 / 9));
     aspect-ratio: 9 / 20;
     overflow: hidden;
-    background: #0E2A1D url('assets/gameplay/bg_game_1080x2400.png') center/cover no-repeat;
+    background: #0E2A1D url('assets/gameplay/bg_game_1080x2400.webp') center/cover no-repeat;
     box-shadow: 0 0 32px rgba(0,0,0,0.6);
     display: flex;
     flex-direction: column;
@@ -63,7 +63,7 @@ body {
     display: block;
     flex: 1;
     padding: 0;
-    background: url('assets/menu/menu_pattern_overlay.png') center/cover no-repeat;
+    background: url('assets/menu/menu_pattern_overlay.webp') center/cover no-repeat;
 }
 
 .menu-vignette-top {
@@ -71,7 +71,7 @@ body {
     top: 0; left: 0; right: 0;
     width: 100%;
     aspect-ratio: 1080 / 520;
-    background: url('assets/menu/menu_vignette_top.png') top center/100% 100% no-repeat;
+    background: url('assets/menu/menu_vignette_top.webp') top center/100% 100% no-repeat;
     pointer-events: none;
     z-index: 1;
 }
@@ -81,7 +81,7 @@ body {
     bottom: 0; left: 0; right: 0;
     width: 100%;
     aspect-ratio: 1080 / 620;
-    background: url('assets/menu/menu_vignette_bottom.png') bottom center/100% 100% no-repeat;
+    background: url('assets/menu/menu_vignette_bottom.webp') bottom center/100% 100% no-repeat;
     pointer-events: none;
     z-index: 1;
 }
@@ -189,7 +189,7 @@ body {
     aspect-ratio: 1;
     max-width: none;
     border: none;
-    background: url('assets/menu/tool_btn_shell.png') center/100% 100% no-repeat;
+    background: url('assets/menu/tool_btn_shell.webp') center/100% 100% no-repeat;
     cursor: pointer;
     padding: 0;
     position: relative;
@@ -233,7 +233,7 @@ body {
     aspect-ratio: 1080 / 188;
     flex-shrink: 0;
     z-index: 20;
-    background: url('assets/gameplay/hud_top_frame.png') top center/100% 100% no-repeat;
+    background: url('assets/gameplay/hud_top_frame.webp') top center/100% 100% no-repeat;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -272,8 +272,8 @@ body {
     object-fit: contain;
 }
 
-.btn-top.btn-home  { background-image: url('assets/gameplay/hud_btn_home_bg.png'); }
-.btn-top.btn-pause { background-image: url('assets/gameplay/hud_btn_pause_bg.png'); }
+.btn-top.btn-home  { background-image: url('assets/gameplay/hud_btn_home_bg.webp'); }
+.btn-top.btn-pause { background-image: url('assets/gameplay/hud_btn_pause_bg.webp'); }
 
 .hud-main {
     position: relative;
@@ -348,7 +348,7 @@ body {
     position: relative;
     overflow: hidden;
     padding: calc(12px * var(--ui-scale));
-    background: url('assets/gameplay/board_stage_bg.png') center/cover no-repeat;
+    background: url('assets/gameplay/board_stage_bg.webp') center/cover no-repeat;
 }
 
 .board-container {
@@ -370,7 +370,7 @@ body {
 .tile {
     position: absolute;
     cursor: pointer;
-    background: url('assets/gameplay/tile_base_ivory.png') center/100% 100% no-repeat;
+    background: url('assets/gameplay/tile_base_ivory.webp') center/100% 100% no-repeat;
     transition: filter 0.12s, transform 0.12s;
     z-index: 1;
     border: none;
@@ -393,7 +393,7 @@ body {
 /* depth shadow under each stacked tile */
 .tile-depth {
     position: absolute;
-    background: url('assets/gameplay/state_tile_shadow.png') center/100% 100% no-repeat;
+    background: url('assets/gameplay/state_tile_shadow.webp') center/100% 100% no-repeat;
     z-index: 0;
     pointer-events: none;
     /* No filter, the shadow PNG already carries the right alpha */
@@ -443,7 +443,7 @@ body {
     right:  -3.57%;
     top:    -2.99%;
     bottom: -2.99%;
-    background: url('assets/gameplay/state_tile_selected_glow.png') center/100% 100% no-repeat;
+    background: url('assets/gameplay/state_tile_selected_glow.webp') center/100% 100% no-repeat;
     pointer-events: none;
     z-index: -1;
 }
@@ -486,7 +486,7 @@ body {
     flex-shrink: 0;
     z-index: 20;
     padding-bottom: var(--safe-bottom);
-    background: url('assets/gameplay/tool_tray_panel.png') bottom center/100% 100% no-repeat;
+    background: url('assets/gameplay/tool_tray_panel.webp') bottom center/100% 100% no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -529,7 +529,7 @@ body {
     right: calc(-4px * var(--ui-scale));
     width: calc(24px * var(--ui-scale));
     aspect-ratio: 1;
-    background: url('assets/gameplay/badge_count_coin.png') center/100% 100% no-repeat;
+    background: url('assets/gameplay/badge_count_coin.webp') center/100% 100% no-repeat;
     color: var(--bg-deep);
     font-weight: 800;
     font-size: calc(11px * var(--ui-scale));
@@ -576,7 +576,7 @@ button:focus-visible,
     content: '';
     position: absolute;
     inset: 0;
-    background: url('assets/modal/modal_overlay_dark.png') center/cover no-repeat;
+    background: url('assets/modal/modal_overlay_dark.webp') center/cover no-repeat;
     opacity: 0.22;
     pointer-events: none;
     z-index: 0;
@@ -588,8 +588,8 @@ button:focus-visible,
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 
 /* Single unified panel for every modal:
-   modal_panel_large.png is ~95% solid, only ~5% transparent border.
-   modal_panel_standard.png is a narrow center-band ornament with ~21%
+   modal_panel_large.webp is ~95% solid, only ~5% transparent border.
+   modal_panel_standard.webp is a narrow center-band ornament with ~21%
    transparent decorative zones top/bottom — unsuitable for content. */
 .modal {
     position: relative;
@@ -597,7 +597,7 @@ button:focus-visible,
     max-width: none;
     max-height: 92%;
     aspect-ratio: 940 / 1480;
-    background: url('assets/modal/modal_panel_large.png') center/100% 100% no-repeat;
+    background: url('assets/modal/modal_panel_large.webp') center/100% 100% no-repeat;
     /* Inner paper is ivory — use a dark warm-brown for body text on it. */
     color: #4A3A1F;
     animation: modalPop 0.28s ease-out;
@@ -608,7 +608,7 @@ button:focus-visible,
     aspect-ratio: 940 / 1120;
 }
 
-/* modal_panel_large.png shape:
+/* modal_panel_large.webp shape:
    - top ~13% gold crest with tribal mask emblem (covers any text behind)
    - middle  : ivory paper zone bordered by gold side-scrolls
    - bottom ~9% : gold scroll trim
@@ -718,7 +718,7 @@ button:focus-visible,
     border: none;
     padding: 0;
     cursor: pointer;
-    background: url('assets/modal/btn_modal_primary.png') center/100% 100% no-repeat;
+    background: url('assets/modal/btn_modal_primary.webp') center/100% 100% no-repeat;
     color: var(--ivory);
     font-weight: 800;
     font-size: calc(15px * var(--ui-scale));
@@ -732,7 +732,7 @@ button:focus-visible,
 .btn-modal:active { transform: scale(0.97); filter: brightness(1.05); }
 
 .btn-modal.secondary {
-    background-image: url('assets/modal/btn_modal_secondary.png');
+    background-image: url('assets/modal/btn_modal_secondary.webp');
     aspect-ratio: 520 / 120;
     color: #4A3A1F;
     text-shadow: 0 1px 0 rgba(255,255,255,0.45);
@@ -789,7 +789,7 @@ button:focus-visible,
 }
 
 .reset-confirm-content .btn-modal.danger {
-    background-image: url('assets/modal/btn_modal_primary.png');
+    background-image: url('assets/modal/btn_modal_primary.webp');
     color: var(--ivory);
     text-shadow: 0 1px 2px rgba(0,0,0,0.45);
 }
@@ -829,7 +829,7 @@ button:focus-visible,
     min-height: calc(44px * var(--ui-scale));
     position: relative;
     cursor: pointer;
-    background: url('assets/modal/level_node_open.png') center/100% 100% no-repeat;
+    background: url('assets/modal/level_node_open.webp') center/100% 100% no-repeat;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -845,10 +845,10 @@ button:focus-visible,
 }
 .level-node.current { color: #4A2A08; }
 .level-node:active { transform: scale(0.94); }
-.level-node.completed { background-image: url('assets/modal/level_node_open.png'); }
-.level-node.current   { background-image: url('assets/modal/level_node_current.png'); }
+.level-node.completed { background-image: url('assets/modal/level_node_open.webp'); }
+.level-node.current   { background-image: url('assets/modal/level_node_current.webp'); }
 .level-node.locked    {
-    background-image: url('assets/modal/level_node_locked.png');
+    background-image: url('assets/modal/level_node_locked.webp');
     cursor: default;
     pointer-events: none;
 }
@@ -907,7 +907,7 @@ button:focus-visible,
     width: min(calc(86px * var(--ui-scale)), 22%);
     min-width: 44px;
     aspect-ratio: 104 / 60;
-    background: url('assets/modal/toggle_track.png') center/100% 100% no-repeat;
+    background: url('assets/modal/toggle_track.webp') center/100% 100% no-repeat;
     cursor: pointer;
     position: relative;
     border: none;
@@ -921,7 +921,7 @@ button:focus-visible,
     left: 6%;
     width: 50%;
     aspect-ratio: 1;
-    background: url('assets/modal/toggle_knob.png') center/100% 100% no-repeat;
+    background: url('assets/modal/toggle_knob.webp') center/100% 100% no-repeat;
     transition: left 0.2s ease;
 }
 .toggle.on::after { left: 44%; }

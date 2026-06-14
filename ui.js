@@ -82,25 +82,25 @@ const UI = {
 
                 <div class="menu-settings">
                     <button class="btn-icon-only" id="btnSettings" aria-label="Settings">
-                        <img src="${ASSET.menu}icon_settings.png" alt="">
+                        <img src="${ASSET.menu}icon_settings.webp" alt="">
                     </button>
                 </div>
 
                 <div class="menu-logo-wrap">
-                    <img src="${ASSET.menu}logo_tribal_tiles.png" alt="Tribal Tiles">
+                    <img src="${ASSET.menu}logo_tribal_tiles.webp" alt="Tribal Tiles">
                 </div>
 
                 <div class="menu-actions">
                     <button class="btn-play" id="btnPlay" aria-label="Play">
-                        <img class="btn-play-art" src="${ASSET.menu}button_play_large.png" alt="">
+                        <img class="btn-play-art" src="${ASSET.menu}button_play_large.webp" alt="">
                     </button>
                     <div class="menu-row">
                         <button class="btn-menu" id="btnLevels" aria-label="Levels">
-                            <img class="btn-icon" src="${ASSET.menu}icon_levels.png" alt="">
+                            <img class="btn-icon" src="${ASSET.menu}icon_levels.webp" alt="">
                             <span class="btn-label">LEVELS</span>
                         </button>
                         <button class="btn-menu" id="btnDaily" aria-label="Daily">
-                            <img class="btn-icon" src="${ASSET.menu}icon_daily.png" alt="">
+                            <img class="btn-icon" src="${ASSET.menu}icon_daily.webp" alt="">
                             <span class="btn-label">DAILY</span>
                         </button>
                     </div>
@@ -122,24 +122,24 @@ const UI = {
             <div class="game-screen">
                 <div class="top-bar">
                     <button class="btn-top btn-home" id="btnHome" aria-label="Home">
-                        <img class="btn-top-icon" src="${ASSET.gameplay}icon_home.png" alt="">
+                        <img class="btn-top-icon" src="${ASSET.gameplay}icon_home.webp" alt="">
                     </button>
 
                     <div class="hud-main" aria-label="Level and timer status">
                         <span class="hud-slot hud-slot-level" aria-hidden="true">
-                            <img class="hud-icon" src="${ASSET.gameplay}icon_mask_level.png" alt="">
+                            <img class="hud-icon" src="${ASSET.gameplay}icon_mask_level.webp" alt="">
                         </span>
                         <div class="hud-readout">
                             <span id="levelLabel">${levelText}</span>
                             <span class="timer-display" id="timerDisplay">0:00</span>
                         </div>
                         <span class="hud-slot hud-slot-timer" aria-hidden="true">
-                            <img class="hud-icon" src="${ASSET.gameplay}icon_timer.png" alt="">
+                            <img class="hud-icon" src="${ASSET.gameplay}icon_timer.webp" alt="">
                         </span>
                     </div>
 
                     <button class="btn-top btn-pause" id="btnPause" aria-label="Pause">
-                        <img class="btn-top-icon" src="${ASSET.gameplay}icon_pause.png" alt="">
+                        <img class="btn-top-icon" src="${ASSET.gameplay}icon_pause.webp" alt="">
                     </button>
                 </div>
 
@@ -149,15 +149,15 @@ const UI = {
 
                 <div class="bottom-bar">
                     <button class="tool-btn ${tools.hint <= 0 ? 'disabled' : ''}" id="btnHint" aria-label="Hint">
-                        <img class="tool-icon" src="${ASSET.gameplay}icon_undo.png" alt="">
+                        <img class="tool-icon" src="${ASSET.gameplay}icon_undo.webp" alt="">
                         <span class="tool-badge" id="hintBadge">${tools.hint}</span>
                     </button>
                     <button class="tool-btn ${tools.undo <= 0 ? 'disabled' : ''}" id="btnUndo" aria-label="Undo">
-                        <img class="tool-icon" src="${ASSET.gameplay}icon_shuffle.png" alt="">
+                        <img class="tool-icon" src="${ASSET.gameplay}icon_shuffle.webp" alt="">
                         <span class="tool-badge" id="undoBadge">${tools.undo}</span>
                     </button>
                     <button class="tool-btn" id="btnShuffle" aria-label="Mix">
-                        <img class="tool-icon" src="${ASSET.gameplay}tile_totem_23_cross_weave.png" alt="">
+                        <img class="tool-icon" src="${ASSET.gameplay}tile_totem_23_cross_weave.webp" alt="">
                         <span class="tool-badge" id="shuffleBadge">${this._toolCountText(tools.shuffle)}</span>
                     </button>
                 </div>
@@ -352,15 +352,15 @@ const UI = {
                     <p class="modal-sub">Take a breath</p>
                     <div class="modal-btns">
                         <button class="btn-modal primary" id="modalResume">
-                            <img class="btn-modal-icon" src="${ASSET.modal}icon_resume.png" alt="">
+                            <img class="btn-modal-icon" src="${ASSET.modal}icon_resume.webp" alt="">
                             RESUME
                         </button>
                         <button class="btn-modal secondary" id="modalRestart">
-                            <img class="btn-modal-icon" src="${ASSET.modal}icon_restart.png" alt="">
+                            <img class="btn-modal-icon" src="${ASSET.modal}icon_restart.webp" alt="">
                             RESTART
                         </button>
                         <button class="btn-modal secondary" id="modalHome">
-                            <img class="btn-modal-icon" src="${ASSET.modal}icon_home.png" alt="">
+                            <img class="btn-modal-icon" src="${ASSET.modal}icon_home.webp" alt="">
                             HOME
                         </button>
                     </div>
@@ -381,7 +381,7 @@ const UI = {
         let starsHTML = '';
         for (let i = 0; i < 3; i++) {
             const dim = i >= stars ? 'dim' : '';
-            starsHTML += `<img class="${dim}" src="${ASSET.modal}icon_star.png" alt="">`;
+            starsHTML += `<img class="${dim}" src="${ASSET.modal}icon_star.webp" alt="">`;
         }
 
         const overlay = document.createElement('div');
@@ -407,11 +407,11 @@ const UI = {
                     </div>
                     <div class="modal-btns">
                         <button class="btn-modal primary" id="modalNext">
-                            <img class="btn-modal-icon" src="${ASSET.modal}icon_next.png" alt="">
+                            <img class="btn-modal-icon" src="${ASSET.modal}icon_next.webp" alt="">
                             NEXT
                         </button>
                         <button class="btn-modal secondary" id="modalHome">
-                            <img class="btn-modal-icon" src="${ASSET.modal}icon_home.png" alt="">
+                            <img class="btn-modal-icon" src="${ASSET.modal}icon_home.webp" alt="">
                             HOME
                         </button>
                     </div>
@@ -448,12 +448,12 @@ const UI = {
 
             let starHTML = '';
             for (let i = 0; i < 3; i++) {
-                if (i < stars) starHTML += `<img src="${ASSET.modal}icon_star.png" alt="">`;
+                if (i < stars) starHTML += `<img src="${ASSET.modal}icon_star.webp" alt="">`;
             }
 
             gridHTML += `
                 <button class="${cls}" data-level="${level.id}" type="button" aria-label="Level ${level.id}">
-                    <img class="lock-icon" src="${ASSET.modal}icon_lock.png" alt="">
+                    <img class="lock-icon" src="${ASSET.modal}icon_lock.webp" alt="">
                     <span class="level-num">${level.id}</span>
                     <span class="level-stars">${starHTML}</span>
                 </button>
@@ -462,7 +462,7 @@ const UI = {
 
         overlay.innerHTML = `
             <div class="modal">
-                <button class="modal-close" id="modalClose" type="button" aria-label="Close"><img src="${ASSET.modal}icon_close.png" alt=""></button>
+                <button class="modal-close" id="modalClose" type="button" aria-label="Close"><img src="${ASSET.modal}icon_close.webp" alt=""></button>
                 <div class="modal-content">
                     <h2>LEVELS</h2>
                     <p class="modal-sub">Choose a level</p>
@@ -493,7 +493,7 @@ const UI = {
         overlay.setAttribute('aria-modal', 'true');
         overlay.innerHTML = `
             <div class="modal modal-compact settings-modal">
-                <button class="modal-close" id="modalClose" type="button" aria-label="Close"><img src="${ASSET.modal}icon_close.png" alt=""></button>
+                <button class="modal-close" id="modalClose" type="button" aria-label="Close"><img src="${ASSET.modal}icon_close.webp" alt=""></button>
                 <div class="modal-content settings-content"></div>
             </div>
         `;
